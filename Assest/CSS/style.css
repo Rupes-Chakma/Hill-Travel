@@ -1,0 +1,13 @@
+
+
+.hero {
+  height: 90vh;
+  background: url('https://www.shutterstock.com/image-photo/sunset-panoramic-view-sajek-bangladesh-260nw-1504951820.jpg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+}
